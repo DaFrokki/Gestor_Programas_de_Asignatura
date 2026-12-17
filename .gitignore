@@ -1,0 +1,4 @@
+#Credenciales y variables de entorno
+.env
+.env*
+!.env.example
